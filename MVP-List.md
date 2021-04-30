@@ -1,4 +1,4 @@
-> 1. Hosting on Heroku (0.5 days)
+## 1. Hosting on Heroku (0.5 days)
 
 ## 2. User Auth (2 days)
 * Sign up, sign in, log out 
