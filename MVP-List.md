@@ -7,24 +7,25 @@
 * User must be logged in to leave a review, like a trail, or add a phot
 
 ## 3. Trails (2 days)
-* Provide user with a map of the trail 
+* Provides user with a map of the trail 
 * Provides user with detailed information about the hike(length, difficulty, etc)
 * Provides user with directions to the specified trail
 * Provides user with photos of the trail
 
-## 4 Search Trails (1 days)
-* User can search for trails or parks
-* User can search for trails based on filters
+## 4. Parks (2 days)
+* Provides user with information on most popular to least popular trails within the park
+* Provides user with photos of the park/ park trails
+* Provide user with a map of the park and the trails located within
 
 ## 5. Reviews, photos, rating (2 days)
 * User can submit/remove/edit reviews, on the trail
 * User can submit/remove photos the trail
 * User can leave a rating out of 5 stars on the trail
 
-## 6. Parks (2 days)
-* Provides user with information on most popular to least popular trails within the park
-* Provides user with photos of the park/ park trails
-* Provide user with a map of the park and the trails located within
+## 6. Search Trails (1 days)
+* User can search for trails or parks
+* User can search for trails based on filters
+
 
 ##  7 Production README (0.5 days)
 
