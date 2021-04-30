@@ -11,7 +11,7 @@
 * Provides user with directions to the specified trail
 * Provides user with photos of the trail
 
-## 4 Search Trails (1.5 days)
+## 4 Search Trails (1 days)
 * User can search for trails or parks
 * User can search for trails based on filters
 
