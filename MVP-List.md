@@ -18,7 +18,6 @@
 ## 5. Reviews, photos, rating (2 days)
 * User can submit/remove/edit reviews, on the trail
 * User can submit/remove photos the trail
-* User can add photos of the trail
 * User can leave a rating out of 5 stars on the trail
 
 ## 6. Parks (2 days)
