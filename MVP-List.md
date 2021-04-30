@@ -28,8 +28,8 @@
 
 ##  7 Production README (0.5 days)
 
-## Bonus
-***
+# Bonus Features
+
 ## Add way points to Map
 * User hovers over way point on map provides user with trail pic, details, rating
 
