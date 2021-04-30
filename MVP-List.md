@@ -4,7 +4,7 @@
 * Sign up, sign in, log out 
 * User can sign in as a demo user, rather than make a new account
 * Users must be log in to preform certain actions
-* User must be logged in to leave a review, like a trail, or add a phot
+* User must be logged in to leave a review, like a trail, or add a photo
 
 ## 3. Trails (2 days)
 * Provides user with a map of the trail 
