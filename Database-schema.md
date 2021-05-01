@@ -27,5 +27,5 @@
 | created_at     | datetime | not null                       |
 | updated_at     | datetime | not null                       |
 
-*index on `trail_name`
-*`park_id` references `parks`
+* index on `trail_name`
+* `park_id` references `parks`
