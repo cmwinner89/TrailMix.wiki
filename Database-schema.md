@@ -1,3 +1,4 @@
+## users
 | id              | integer  | not null, primary key     |
 |-----------------|----------|---------------------------|
 | fname           | string   | not null                  |
