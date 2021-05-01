@@ -41,3 +41,16 @@
 | created_at  | datetime  | not null              |
 | updated_at  | date_time | not null              |
 * index on `park_name`
+
+## `reviews`
+| id         | integer  | not null, primary key |
+|------------|----------|-----------------------|
+| post_date  | date     | not null              |
+| rating     | integer  | not null              |
+| review     | text     | not null              |
+| user_id    | integer  | not null, indexed     |
+| trail_id   | integer  | not null, indexed     |
+| created_at | datetime | not null              |
+| updated_at | datetime | not null              |
+* `user_id` references `users`
+* `trail_id` references `trails`
