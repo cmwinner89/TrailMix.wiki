@@ -29,3 +29,15 @@
 
 * index on `trail_name`
 * `park_id` references `parks`
+
+## `parks`
+| id          | integer   | not null, primary key |
+|-------------|-----------|-----------------------|
+| park_name   | string    | not null, indexed     |
+| description | text      | not null              |
+| contact     | string    | not null              |
+| acreage     | integer   | not null              |
+| park_type   | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | date_time | not null              |
+* index on `park_name`
