@@ -18,6 +18,7 @@
 | column name    | data type | details                        |
 |----------------|-----------|--------------------------------|
 | `id `            | integer   | not null, primary key          |
+| `trail_name`     | string    | not null, indexed
 | `summary`        | text      | not null                       |
 | `description`    | text      | not null                       |
 | `length`         | integer   | not null                       |
