@@ -106,7 +106,7 @@
 
      },
      ui: {
-        loading:
+        loading: false
      },
      session: {
         currentUser: 22
