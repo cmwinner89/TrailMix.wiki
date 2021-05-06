@@ -5,8 +5,6 @@
 | `fname`           | string    | not null                  |
 | `lname`           | string    | not null                  |
 | `email`           | string    | not null, indexed, unique |
-| `city`            | string    |                           |
-| `state`           | string    |                           |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null indexed, unique  |
 | `created_at`      | datetime  | not null                  |
@@ -18,11 +16,13 @@
 | column name    | data type | details                        |
 |----------------|-----------|--------------------------------|
 | `id `            | integer   | not null, primary key          |
-| `trail_name`     | string    | not null, indexed
+| `trail_name`     | string    | not null, indexed              |
 | `summary`        | text      | not null                       |
-| `description`    | text      | not null                       |
+| `description`    | text      |                                |
 | `length`         | integer   | not null                       |
 | `elevation_gain` | integer   | not null                       |
+| `latitude        | integer   | not null                       |
+| `longitude       | integer   | not null                       |
 | `route_type`     | string    | not null                       |
 | `difficulty`     | string    | not null                       |
 | `park_id`        | integer   | not null, indexed, foreign key |
@@ -31,6 +31,7 @@
 
 * index on `trail_name`
 * `park_id` references `parks`
+* `route_type` include loop, out-and0back, point-to-point
 
 ## `parks`
 | column name | data type | details               |
@@ -44,6 +45,7 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 * index on `park_name`
+* `park-type` include state, national, recreational
 
 ## `reviews`
 | column name | data type | details           |
