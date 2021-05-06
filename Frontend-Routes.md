@@ -28,7 +28,7 @@ The following components will be defined in the `App` component.
       * `Review Index`
 * `/users/:user_id`
   * `Profile Component`
-* `/users/review/user_id
+* `/users/review/user_id`
   * `Review form`
 * `/users/review/user_id/edit`
   * `Review form`
