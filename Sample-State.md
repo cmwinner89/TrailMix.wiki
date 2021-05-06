@@ -33,6 +33,8 @@
                                 charge.  Annual pass are available aswell!",
                   length: 9.5,
                   elevation_gain: 2,683,
+                  latitude: 38.17557607,
+                  longitude: -77.67188868,
                   route_type: "loop",
                   difficulty: "hard"
                   park_id: 5
@@ -46,6 +48,8 @@
                                 charge.  Annual pass are available as well!",
                   length: 9,
                   elevation_gain: 2,372,
+                  latitude:  38.5398462,
+                  longitude: -78.355838,
                   route_type: "Loop",
                   difficulty: "hard",
                   park_id: 5
@@ -58,6 +62,8 @@
                   description: "Subject to closure due to wildlife activity.",
                   length: 4.9,
                   elevation_gain: 357,
+                  latitude: 44 27 37.31,
+                  longitude:  -110 49 41.59,
                   route_type: "Loop",
                   difficulty: "hard"
                   park_id: 11
