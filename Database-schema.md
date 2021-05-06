@@ -21,8 +21,8 @@
 | `description`    | text      |                                |
 | `length`         | integer   | not null                       |
 | `elevation_gain` | integer   | not null                       |
-| `latitude        | integer   | not null                       |
-| `longitude       | integer   | not null                       |
+| `latitude`        | integer   | not null                      |
+| `longitude`       | integer   | not null                      |
 | `route_type`     | string    | not null                       |
 | `difficulty`     | string    | not null                       |
 | `park_id`        | integer   | not null, indexed, foreign key |
