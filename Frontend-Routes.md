@@ -3,7 +3,7 @@
 * `Root`
   * `App`
     * `MainNav`
-    * `[Main Component]
+    * [Main Component]
     * `Footer`
 
 ***
