@@ -1,4 +1,5 @@
 Welcome to the TrailMix wiki!
+
 [MVP List](https://github.com/cmwinner89/TrailMix/wiki/MVP-List)
 
 [Database Scehma](https://github.com/cmwinner89/TrailMix/wiki/Database-schema)
